@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Play:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+        <title>Document</title>
+    <style>
+        @import url('https://fonts.cdnfonts.com/css/cursed-timer-ulil');
+    </style>
+                
+    </head>
+        <link rel="stylesheet" href="scoreboard.css">
+
+    <body>
+        <section class="heading">
+            <div class="column">
+                <h1 id="title">HOME</h1>
+                <p id="num1-el"></p>
+                <button onclick="add1H()">+1</button>
+                <button onclick="add2H()">+2</button>
+                <button onclick="add3H()">+3</button>
+            </div>
+
+             <div class="column">
+                <h1 id="title">GUEST</h1>
+                <p id="num2-el"></p>
+                <button onclick="add1G()">+1</button>
+                <button onclick="add2G()">+2</button>
+                <button onclick="add3G()">+3</button>
+            </div>
+
+        </section>
+        <script src="scoreboard.js"></script>
+    </body>
+</html>
